@@ -2,8 +2,11 @@
 
 A lightweight, browser-based planner for organizing interview preparation into a 15-day study schedule. Track question sets across six technical and interview subjects, monitor overall and per-subject progress, and pick up where you left off.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Studyspace-7963d8)](https://tracker-virid-phi.vercel.app/)
+
 ## Table of Contents
 
+- [Live Demo](#live-demo)
 - [Problem Statement](#problem-statement)
 - [Objectives](#objectives)
 - [Key Features](#key-features)
@@ -13,12 +16,11 @@ A lightweight, browser-based planner for organizing interview preparation into a
 - [Installation and Setup](#installation-and-setup)
 - [How to Run the Project](#how-to-run-the-project)
 - [Usage Instructions](#usage-instructions)
-- [Screenshots](#screenshots)
-- [API Documentation](#api-documentation)
-- [Future Enhancements](#future-enhancements)
-- [Contributing](#contributing)
-- [License](#license)
 - [Author / Developer](#author--developer)
+
+## Live Demo
+
+Try the deployed planner: [https://tracker-virid-phi.vercel.app/](https://tracker-virid-phi.vercel.app/)
 
 ## Problem Statement
 
@@ -90,34 +92,16 @@ Tracker/
 
 ## Installation and Setup
 
-No dependency installation or build step is required.
+The project is a static website and does not require dependency installation or a build step. To get a local copy:
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/himatentu/Tracker.git
-   cd Tracker
-   ```
-
-2. Use a modern web browser. For local development, use Python 3's built-in static file server as described below.
+```bash
+git clone https://github.com/himatentu/Tracker.git
+cd Tracker
+```
 
 ## How to Run the Project
 
-From the project directory, start a local server:
-
-```bash
-py -m http.server 8000
-```
-
-If the `py` launcher is unavailable, use:
-
-```bash
-python -m http.server 8000
-```
-
-Open [http://localhost:8000](http://localhost:8000) in your browser. Stop the server with `Ctrl+C`.
-
-The app is static and can also be hosted by any static web server. A local server is recommended so browser storage behaves consistently for the site origin.
+Open `index.html` from the project folder in a modern web browser. To use the deployed version, visit the [live demo](https://tracker-virid-phi.vercel.app/).
 
 ## Usage Instructions
 
@@ -130,33 +114,6 @@ The app is static and can also be hosted by any static web server. A local serve
 
 Progress is local to the browser and site origin; it is not synchronized between devices. Clearing browser data or using a different browser/profile may remove or hide saved progress.
 
-## Screenshots
-
-No screenshot files are present in the repository.
-
-## API Documentation
-
-Not applicable. The project does not define or consume an application API.
-
-## Future Enhancements
-
-No future enhancements or roadmap are documented in the repository. The features described above are the implemented scope.
-
-## Contributing
-
-Contributions can be proposed through GitHub issues or pull requests:
-
-1. Fork the repository and create a branch for your change.
-2. Keep changes focused and consistent with the existing static HTML, CSS, and JavaScript structure.
-3. Test the app in a browser, including progress saving and the relevant responsive layout.
-4. Open a pull request describing the change and how it was verified.
-
-There is no automated test or build command configured in the repository.
-
-## License
-
-No license is specified in the repository.
-
 ## Author / Developer
 
-Author or developer attribution is not specified in the repository.
+**Hima Bindu Tentu**
