@@ -116,4 +116,5 @@ Progress is local to the browser and site origin; it is not synchronized between
 
 ## Author / Developer
 
-**Hima Bindu Tentu**
+[**Hima Bindu Tentu**](https://github.com/himatentu)
+
